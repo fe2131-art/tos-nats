@@ -1,0 +1,73 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official NATS Server image, Alpine variant (the
+    # plain 2.15.3 tag is the scratch variant, which has
+    # no shell or wget for the healthcheck probe; the
+    # Alpine variant ships both), version-pinned.
+    image: nats:2.15.3-alpine
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # JetStream file store (see command below): streams
+      # and their messages live here. Mounting the TOS
+      # data folder keeps them across restarts and
+      # upgrades. An empty data folder is safe: the
+      # server initializes a fresh JetStream store on
+      # first start. Back this folder up with the rest
+      # of the NAS data and keep it private.
+      - /Volume1/DockerAppData/__APP_ID__/data:/data
+    # Client port only (4222 inside the container; NATS
+    # clients connect here). The monitoring port (8222,
+    # used by the healthcheck inside the container) and
+    # the cluster route port (6222) are not published
+    # (the single-port policy, same as the other apps),
+    # so this is a single-node server: no clustering
+    # and no external monitoring endpoint.
+    ports:
+      - "18148:4222"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # The image's default Cmd loads its baked-in
+    # /etc/nats/nats-server.conf, which also opens a
+    # cluster route listener protected by a known
+    # example route credential from upstream. This
+    # package deliberately does not use that config:
+    # the command below is upstream's documented flag
+    # form and enables JetStream with its file store in
+    # the TOS data folder (-js -sd /data) plus the
+    # monitoring endpoint on 8222 inside the container
+    # (-m 8222, healthcheck only, not published). No
+    # cluster listener is opened and no credential of
+    # any kind is packaged.
+    # No user: field — the image declares no User and
+    # its entrypoint does not drop privileges, so the
+    # server runs as root as upstream ships it; this
+    # only affects file ownership inside the mounted
+    # data folder.
+    # Authentication is off by default and the client
+    # protocol is unencrypted, so anyone who can reach
+    # the port can publish and subscribe to all
+    # subjects and read stored JetStream messages —
+    # trusted LAN only, never expose it to the
+    # internet (see the .lang, disclosed in all 26
+    # languages). NATS has no web interface.
+    command: ["nats-server", "-js", "-sd", "/data", "-m", "8222"]
+    healthcheck:
+      # No built-in HEALTHCHECK in the image config.
+      # The Alpine image ships busybox wget (verified
+      # live); the probe GETs the monitoring /healthz
+      # endpoint, which answers 200 while the server is
+      # up and fails on a wrong port (both verified
+      # live).
+      test: ["CMD-SHELL", "env -u http_proxy -u https_proxy -u HTTP_PROXY -u HTTPS_PROXY wget -q -O /dev/null http://127.0.0.1:8222/healthz"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18148
+    protocol: http

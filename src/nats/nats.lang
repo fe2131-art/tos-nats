@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the NATS TOS 7 Docker application.
+# File name MUST be: nats.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS 是 TerraMaster NAS 上的开源消息系统：可发布和订阅主题，并用 JetStream 存储消息。基于官方 NATS Alpine 容器镜像打包（Apache-2.0），单个容器；JetStream 数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。仅发布客户端端口：这是单节点服务器，没有网页界面，监控和集群端口未发布。身份验证默认关闭且协议未加密，任何能访问该端口的人都可以读取和发布所有消息。请仅在可信局域网中使用，切勿暴露到互联网。"
+
+[zh-hk]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS 是 TerraMaster NAS 上的開源訊息系統：可發布和訂閱主題，並用 JetStream 儲存訊息。基於官方 NATS Alpine 容器映像打包（Apache-2.0），單個容器；JetStream 資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。僅發布用戶端連接埠：這是單節點伺服器，沒有網頁介面，監控和叢集連接埠未發布。身分驗證預設關閉且協定未加密，任何能存取該連接埠的人都可以讀取和發布所有訊息。請僅在可信區域網路中使用，切勿暴露到網際網路。"
+
+[en-us]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS is an open-source messaging system for your TerraMaster NAS: publish and subscribe to subjects and store messages with JetStream. Packaged from the official NATS Alpine container image (Apache-2.0), a single container; JetStream data is stored in the TOS data folder, so back it up with the rest of your NAS data. Only the client port is published: this is a single-node server with no web interface, and the monitoring and cluster ports are not published. Authentication is off and the protocol is unencrypted, so anyone who can reach the port can read and publish all messages. Trusted LAN only, never expose it to the internet."
+
+[ko-kr]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS는 TerraMaster NAS에서 사용하는 오픈소스 메시징 시스템으로, 주제를 발행하고 구독하며 JetStream으로 메시지를 저장할 수 있습니다. 공식 NATS Alpine 컨테이너 이미지(Apache-2.0)로 패키징된 단일 컨테이너이며, JetStream 데이터는 TOS 데이터 폴더에 저장되므로 NAS의 다른 데이터와 함께 백업하십시오. 클라이언트 포트만 게시됩니다. 웹 인터페이스가 없는 단일 노드 서버이며 모니터링 및 클러스터 포트는 게시되지 않습니다. 인증이 꺼져 있고 프로토콜이 암호화되지 않아 포트에 접근할 수 있는 누구나 모든 메시지를 읽고 발행할 수 있습니다. 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마십시오."
+
+[ja-jp]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS は TerraMaster NAS 上のオープンソースのメッセージングシステムで、サブジェクトへのパブリッシュ／サブスクライブと JetStream によるメッセージ保存ができます。公式 NATS Alpine コンテナイメージ（Apache-2.0）でパッケージングした単一コンテナで、JetStream データは TOS データフォルダに保存されるため、NAS の他のデータと一緒にバックアップしてください。公開されるのはクライアントポートのみで、Web インターフェースのない単一ノードサーバーです。監視ポートとクラスタポートは公開されません。認証は無効でプロトコルは暗号化されていないため、ポートに到達できる人は誰でも全メッセージの読み取りと発行ができます。信頼できる LAN 内でのみ使用し、インターネットに公開しないでください。"
+
+[de-de]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS ist ein Open-Source-Messaging-System für Ihr TerraMaster NAS: Veröffentlichen und abonnieren Sie Subjects und speichern Sie Nachrichten mit JetStream. Gepackt aus dem offiziellen NATS-Alpine-Container-Image (Apache-2.0), ein einzelner Container; JetStream-Daten liegen im TOS-Datenordner, sichern Sie ihn mit den übrigen NAS-Daten. Veröffentlicht ist nur der Client-Port: ein Einzelknoten-Server ohne Weboberfläche, Monitoring- und Cluster-Ports sind nicht veröffentlicht. Die Authentifizierung ist aus und das Protokoll unverschlüsselt, sodass jeder mit Zugriff auf den Port alle Nachrichten lesen und veröffentlichen kann. Nur in einem vertrauenswürdigen LAN, niemals ins Internet freigeben."
+
+[fr-fr]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS est un système de messagerie open source pour votre NAS TerraMaster : publiez et abonnez-vous à des sujets et stockez des messages avec JetStream. Package créé à partir de l'image de conteneur officielle NATS Alpine (Apache-2.0), un seul conteneur ; les données JetStream sont stockées dans le dossier de données TOS, sauvegardez-le avec le reste de vos données NAS. Seul le port client est publié : serveur à nœud unique sans interface Web, les ports de supervision et de cluster ne sont pas publiés. L'authentification est désactivée et le protocole n'est pas chiffré, donc toute personne pouvant atteindre le port peut lire et publier tous les messages. Réseau local de confiance uniquement, ne l'exposez jamais à Internet."
+
+[it-it]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS è un sistema di messaggistica open source per il tuo NAS TerraMaster: pubblica e sottoscrivi subject e archivia messaggi con JetStream. Pacchetto basato sull'immagine container ufficiale NATS Alpine (Apache-2.0), un singolo container; i dati JetStream sono archiviati nella cartella dati TOS, quindi eseguine il backup con il resto dei dati del NAS. È pubblicata solo la porta client: server a nodo singolo senza interfaccia Web, le porte di monitoraggio e cluster non sono pubblicate. L'autenticazione è disattivata e il protocollo non è cifrato, quindi chiunque possa raggiungere la porta può leggere e pubblicare tutti i messaggi. Solo su LAN fidata, non esporlo mai a Internet."
+
+[es-es]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS es un sistema de mensajería de código abierto para tu NAS TerraMaster: publica y suscríbete a temas y almacena mensajes con JetStream. Empaquetado desde la imagen de contenedor oficial NATS Alpine (Apache-2.0), un solo contenedor; los datos de JetStream se guardan en la carpeta de datos de TOS, así que haz copia de seguridad junto con el resto de tus datos del NAS. Solo se publica el puerto de cliente: servidor de un solo nodo sin interfaz web, los puertos de monitorización y de clúster no se publican. La autenticación está desactivada y el protocolo no está cifrado, así que cualquiera que pueda llegar al puerto puede leer y publicar todos los mensajes. Solo en una LAN de confianza, nunca lo expongas a Internet."
+
+[hu-hu]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "A NATS nyílt forráskódú üzenetkezelő rendszer a TerraMaster NAS-hoz: tegyen közzé és iratkozzon fel témákra, és tároljon üzeneteket JetStreammel. A hivatalos NATS Alpine konténerkép (Apache-2.0) alapján csomagolva, egyetlen konténer; a JetStream-adatok a TOS adatmappájában tárolódnak, készítsen róluk biztonsági másolatot a NAS többi adatával együtt. Csak a kliensport van közzétéve: egycsomópontos szerver webes felület nélkül, a felügyeleti és fürtportok nincsenek közzétéve. A hitelesítés ki van kapcsolva és a protokoll titkosítatlan, így aki eléri a portot, minden üzenetet olvashat és közzétehet. Csak megbízható LAN-on, soha ne tegye ki az internetnek."
+
+[pl-pl]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS to otwartoźródłowy system wiadomości dla Twojego NAS TerraMaster: publikuj i subskrybuj tematy oraz przechowuj wiadomości w JetStream. Pakiet oparty na oficjalnym obrazie kontenera NATS Alpine (Apache-2.0), jeden kontener; dane JetStream są przechowywane w folderze danych TOS, więc twórz ich kopię zapasową wraz z resztą danych NAS. Opublikowany jest tylko port klienta: serwer jednowęzłowy bez interfejsu WWW, porty monitorowania i klastra nie są opublikowane. Uwierzytelnianie jest wyłączone, a protokół nie jest szyfrowany, więc każdy, kto dotrze do portu, może czytać i publikować wszystkie wiadomości. Tylko zaufana sieć LAN, nigdy nie wystawiaj go do internetu."
+
+[tr-tr]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS, TerraMaster NAS için açık kaynaklı bir mesajlaşma sistemidir: konulara yayın yapın ve abone olun, mesajları JetStream ile saklayın. Resmi NATS Alpine kapsayıcı görüntüsünden (Apache-2.0) paketlenmiştir, tek kapsayıcıdır; JetStream verileri TOS veri klasöründe saklanır, NAS verilerinizin geri kalanıyla birlikte yedekleyin. Yalnızca istemci bağlantı noktası yayınlanır: web arayüzü olmayan tek düğümlü bir sunucudur, izleme ve küme bağlantı noktaları yayınlanmaz. Kimlik doğrulama kapalıdır ve protokol şifrelenmemiştir, bu nedenle bağlantı noktasına ulaşabilen herkes tüm mesajları okuyup yayınlayabilir. Yalnızca güvenilir LAN, asla internete açmayın."
+
+[ru-ru]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS — система обмена сообщениями с открытым исходным кодом для вашего NAS TerraMaster: публикуйте сообщения и подписывайтесь на темы, храните сообщения с помощью JetStream. Упаковано из официального образа контейнера NATS Alpine (Apache-2.0), один контейнер; данные JetStream хранятся в папке данных TOS, делайте её резервную копию вместе с остальными данными NAS. Опубликован только клиентский порт: одноузловой сервер без веб-интерфейса, порты мониторинга и кластера не опубликованы. Аутентификация отключена, а протокол не зашифрован, поэтому любой, кто может достичь порта, может читать и публиковать все сообщения. Только доверенная локальная сеть, никогда не открывайте доступ из интернета."
+
+[pt-pt]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "O NATS é um sistema de mensagens de código aberto para o seu NAS TerraMaster: publique e subscreva tópicos e armazene mensagens com o JetStream. Empacotado a partir da imagem de contentor oficial NATS Alpine (Apache-2.0), um único contentor; os dados do JetStream ficam na pasta de dados do TOS, faça cópia de segurança com o resto dos dados do NAS. Só a porta de cliente é publicada: servidor de nó único sem interface Web, as portas de monitorização e de cluster não são publicadas. A autenticação está desligada e o protocolo não é cifrado, pelo que quem alcançar a porta pode ler e publicar todas as mensagens. Apenas LAN de confiança, nunca o exponha à internet."
+
+[cs-cz]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS je open-source systém zasílání zpráv pro váš NAS TerraMaster: publikujte a odebírejte témata a ukládejte zprávy pomocí JetStream. Zabalené z oficiálního obrazu kontejneru NATS Alpine (Apache-2.0), jeden kontejner; data JetStream jsou uložena ve složce dat TOS, zálohujte ji se zbytkem dat NAS. Zveřejněn je pouze klientský port: server s jedním uzlem bez webového rozhraní, porty monitorování a clusteru zveřejněny nejsou. Ověřování je vypnuté a protokol není šifrovaný, takže kdokoli, kdo se dostane na port, může číst a publikovat všechny zprávy. Pouze důvěryhodná LAN, nikdy nevystavujte internetu."
+
+[da-dk]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS er et open source-beskedsystem til din TerraMaster NAS: udgiv og abonner på emner og gem beskeder med JetStream. Pakket fra det officielle NATS Alpine-containerimage (Apache-2.0), én container; JetStream-data gemmes i TOS-datamappen, så sikkerhedskopier den med resten af dine NAS-data. Kun klientporten er udgivet: en enkeltknude-server uden webgrænseflade, og overvågnings- og klyngeportene er ikke udgivet. Godkendelse er slået fra, og protokollen er ukrypteret, så alle, der kan nå porten, kan læse og udgive alle beskeder. Kun betroet LAN, eksponer den aldrig for internettet."
+
+[nl-nl]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS is een open-source berichtensysteem voor uw TerraMaster NAS: publiceer en abonneer u op onderwerpen en sla berichten op met JetStream. Verpakt vanuit de officiële NATS Alpine-containerimage (Apache-2.0), één container; JetStream-gegevens staan in de TOS-gegevensmap, maak er een back-up van met de rest van uw NAS-gegevens. Alleen de clientpoort is gepubliceerd: een server met één knooppunt zonder webinterface, de monitoring- en clusterpoorten zijn niet gepubliceerd. Authenticatie staat uit en het protocol is onversleuteld, dus iedereen die de poort kan bereiken kan alle berichten lezen en publiceren. Alleen vertrouwd LAN, stel het nooit bloot aan internet."
+
+[nb-no]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS er et åpen kildekode-meldingssystem for din TerraMaster NAS: publiser og abonner på emner og lagre meldinger med JetStream. Pakket fra det offisielle NATS Alpine-containerbildet (Apache-2.0), én container; JetStream-data lagres i TOS-datamappen, så ta sikkerhetskopi av den sammen med resten av NAS-dataene. Bare klientporten er publisert: en enkeltknute-server uten webgrensesnitt, og overvåkings- og klyngeportene er ikke publisert. Autentisering er av og protokollen er ukryptert, så alle som kan nå porten kan lese og publisere alle meldinger. Kun betrodd LAN, eksponer den aldri for internett."
+
+[sv-se]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS är ett meddelandesystem med öppen källkod för din TerraMaster NAS: publicera och prenumerera på ämnen och lagra meddelanden med JetStream. Paketerat från den officiella NATS Alpine-containerbilden (Apache-2.0), en enda container; JetStream-data lagras i TOS-datamappen, säkerhetskopiera den med resten av din NAS-data. Endast klientporten publiceras: en server med en enda nod utan webbgränssnitt, och övervaknings- och klusterportarna publiceras inte. Autentisering är avstängd och protokollet är okrypterat, så alla som kan nå porten kan läsa och publicera alla meddelanden. Endast betrott LAN, exponera den aldrig mot internet."
+
+[el-gr]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "Το NATS είναι ένα σύστημα ανταλλαγής μηνυμάτων ανοιχτού κώδικα για το TerraMaster NAS σας: δημοσιεύστε και εγγραφείτε σε θέματα και αποθηκεύστε μηνύματα με το JetStream. Συσκευασμένο από την επίσημη εικόνα κοντέινερ NATS Alpine (Apache-2.0), ένα κοντέινερ· τα δεδομένα JetStream αποθηκεύονται στον φάκελο δεδομένων TOS, δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα NAS. Δημοσιεύεται μόνο η θύρα πελάτη: διακομιστής ενός κόμβου χωρίς διεπαφή ιστού, οι θύρες παρακολούθησης και συμπλέγματος δεν δημοσιεύονται. Ο έλεγχος ταυτότητας είναι απενεργοποιημένος και το πρωτόκολλο δεν είναι κρυπτογραφημένο, οπότε όποιος φτάσει στη θύρα μπορεί να διαβάσει και να δημοσιεύσει όλα τα μηνύματα. Μόνο αξιόπιστο LAN, μην το εκθέτετε ποτέ στο διαδίκτυο."
+
+[ro-ro]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS este un sistem de mesagerie open-source pentru NAS-ul dvs. TerraMaster: publicați și abonați-vă la subiecte și stocați mesaje cu JetStream. Ambalat din imaginea oficială de container NATS Alpine (Apache-2.0), un singur container; datele JetStream sunt stocate în folderul de date TOS, faceți-i copie de rezervă împreună cu restul datelor NAS. Este publicat doar portul client: server cu un singur nod, fără interfață web, porturile de monitorizare și cluster nu sunt publicate. Autentificarea este oprită și protocolul nu este criptat, așa că oricine poate ajunge la port poate citi și publica toate mesajele. Doar LAN de încredere, nu îl expuneți niciodată la internet."
+
+[th-th]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS คือระบบรับส่งข้อความโอเพนซอร์สสำหรับ NAS TerraMaster ของคุณ: เผยแพร่และสมัครรับหัวข้อ และจัดเก็บข้อความด้วย JetStream บรรจุจากอิมเมจคอนเทนเนอร์ NATS Alpine อย่างเป็นทางการ (Apache-2.0) คอนเทนเนอร์เดียว ข้อมูล JetStream ถูกเก็บในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS อื่น ๆ เผยแพร่เฉพาะพอร์ตไคลเอนต์เท่านั้น เป็นเซิร์ฟเวอร์โหนดเดียวไม่มีอินเทอร์เฟซเว็บ และพอร์ตการตรวจสอบและคลัสเตอร์ไม่ได้เผยแพร่ การยืนยันตัวตนปิดอยู่และโปรโตคอลไม่ได้เข้ารหัส ดังนั้นใครก็ตามที่เข้าถึงพอร์ตได้สามารถอ่านและเผยแพร่ข้อความทั้งหมดได้ ใช้เฉพาะ LAN ที่เชื่อถือได้ อย่าเปิดสู่อินเทอร์เน็ตเด็ดขาด"
+
+[vi-vn]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS là hệ thống nhắn tin mã nguồn mở cho NAS TerraMaster của bạn: xuất bản và đăng ký các chủ đề và lưu trữ tin nhắn bằng JetStream. Đóng gói từ hình ảnh container NATS Alpine chính thức (Apache-2.0), một container duy nhất; dữ liệu JetStream được lưu trong thư mục dữ liệu TOS, hãy sao lưu cùng phần còn lại của dữ liệu NAS. Chỉ cổng máy khách được công bố: máy chủ một nút không có giao diện web, các cổng giám sát và cụm không được công bố. Xác thực đang tắt và giao thức không được mã hóa, vì vậy bất kỳ ai có thể truy cập cổng đều có thể đọc và xuất bản mọi tin nhắn. Chỉ LAN đáng tin cậy, không bao giờ phơi bày ra internet."
+
+[id-id]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS adalah sistem perpesanan sumber terbuka untuk NAS TerraMaster Anda: terbitkan dan berlangganan topik serta simpan pesan dengan JetStream. Dikemas dari image kontainer resmi NATS Alpine (Apache-2.0), satu kontainer; data JetStream disimpan di folder data TOS, cadangkan bersama data NAS lainnya. Hanya port klien yang diterbitkan: server satu node tanpa antarmuka web, port pemantauan dan klaster tidak diterbitkan. Autentikasi nonaktif dan protokol tidak terenkripsi, jadi siapa pun yang dapat menjangkau port dapat membaca dan menerbitkan semua pesan. Hanya LAN tepercaya, jangan pernah mengeksposnya ke internet."
+
+[ar-sa]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS هو نظام مراسلة مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: انشر واشترك في المواضيع وخزّن الرسائل باستخدام JetStream. مُغلّف من صورة حاوية NATS Alpine الرسمية (Apache-2.0)، حاوية واحدة؛ تُخزَّن بيانات JetStream في مجلد بيانات TOS، فانسخها احتياطيًا مع بقية بيانات NAS. يُنشر منفذ العميل فقط: خادم بعقدة واحدة بدون واجهة ويب، ولا تُنشر منافذ المراقبة والعنقود. المصادقة متوقفة والبروتوكول غير مشفر، لذا يمكن لأي شخص يصل إلى المنفذ قراءة جميع الرسائل ونشرها. شبكة محلية موثوقة فقط، ولا تعرّضه للإنترنت أبدًا."
+
+[he-il]
+name = "NATS"
+auth = "__PUBLISHER__"
+descript = "NATS היא מערכת הודעות בקוד פתוח עבור ה-TerraMaster NAS שלך: פרסם והירשם לנושאים ואחסן הודעות באמצעות JetStream. ארוז מתמונת המכולה הרשמית NATS Alpine (Apache-2.0), מכולה אחת; נתוני JetStream מאוחסנים בתיקיית הנתונים של TOS, גבה אותה עם שאר נתוני ה-NAS. רק יציאת הלקוח מתפרסמת: שרת בעל צומת אחד ללא ממשק אינטרנט, ויציאות הניטור והאשכול אינן מתפרסמות. האימות כבוי והפרוטוקול אינו מוצפן, כך שכל מי שיכול להגיע ליציאה יכול לקרוא ולפרסם את כל ההודעות. LAN מהימן בלבד, לעולם אל תחשוף אותו לאינטרנט."

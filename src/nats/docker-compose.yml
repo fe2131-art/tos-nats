@@ -8,15 +8,17 @@ services:
     # Alpine variant ships both), version-pinned.
     image: nats:2.15.3-alpine
     container_name: __APP_ID__
+    # Non-root (V1 remediation 2026-12-14): runs as 1000:1000.
+    user: "1000:1000"
     restart: unless-stopped
+    # JetStream file store (see command below): streams
+    # and their messages live here. Mounting the TOS
+    # data folder keeps them across restarts and
+    # upgrades. An empty data folder is safe: the
+    # server initializes a fresh JetStream store on
+    # first start. Back this folder up with the rest
+    # of the NAS data and keep it private.
     volumes:
-      # JetStream file store (see command below): streams
-      # and their messages live here. Mounting the TOS
-      # data folder keeps them across restarts and
-      # upgrades. An empty data folder is safe: the
-      # server initializes a fresh JetStream store on
-      # first start. Back this folder up with the rest
-      # of the NAS data and keep it private.
       - /Volume1/DockerAppData/__APP_ID__/data:/data
     # Client port only (4222 inside the container; NATS
     # clients connect here). The monitoring port (8222,
@@ -41,7 +43,7 @@ services:
     # (-m 8222, healthcheck only, not published). No
     # cluster listener is opened and no credential of
     # any kind is packaged.
-    # No user: field — the image declares no User and
+    # V1 remediation 2026-12-14: user: now set explicitly in this file (previously no user field) — the image declares no User and
     # its entrypoint does not drop privileges, so the
     # server runs as root as upstream ships it; this
     # only affects file ownership inside the mounted
